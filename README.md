@@ -53,7 +53,7 @@ I developed a modern, responsive HTML page with AWS branding and dark mode aesth
   *(Replaced `YOUR-BUCKET-NAME` with my actual bucket name).*
 
 ## Final Output
-- **S3 Website URL**: `http://YOUR-BUCKET-NAME.s3-website-YOUR-REGION.amazonaws.com`
+- **S3 Website URL**: [http://aws-assignment-kirti-anurag.s3-website.eu-north-1.amazonaws.com/](http://aws-assignment-kirti-anurag.s3-website.eu-north-1.amazonaws.com/)
 
 ## Screenshots
 *(Add your screenshots here before final submission)*
