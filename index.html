@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My AWS Website</title>
+    <style>
+        :root {
+            --primary: #FF9900; /* AWS Orange */
+            --bg: #1a1a2e;
+            --text: #ffffff;
+            --accent: #0f3460;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            padding: 3rem;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #FF9900, #FFC300);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        p {
+            font-size: 1.2rem;
+            color: #a0a0c0;
+            margin-bottom: 2rem;
+        }
+
+        .aws-logo {
+            width: 80px;
+            margin-bottom: 1.5rem;
+            filter: drop-shadow(0 0 10px var(--primary));
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Subtle background glow */
+        body::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, rgba(255, 153, 0, 0.1) 0%, transparent 70%);
+            transform: translate(-50%, -50%);
+            z-index: -1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <svg class="aws-logo" viewBox="0 0 75 45" xmlns="http://www.w3.org/2000/svg">
+            <path d="M37.5 0C16.8 0 0 10.1 0 22.5C0 34.9 16.8 45 37.5 45C58.2 45 75 34.9 75 22.5C75 10.1 58.2 0 37.5 0ZM37.5 40.5C20.4 40.5 6.6 32.4 6.6 22.5C6.6 12.6 20.4 4.5 37.5 4.5C54.6 4.5 68.4 12.6 68.4 22.5C68.4 32.4 54.6 40.5 37.5 40.5Z" fill="#FF9900"/>
+        </svg>
+        <h1>Hello AWS</h1>
+        <p>This is my first static website hosted on S3.</p>
+    </div>
+</body>
+</html>
